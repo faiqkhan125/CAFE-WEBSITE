@@ -1,0 +1,7 @@
+{
+  "name": "SR Cafe Ordering",
+  "description": "A mobile-first, pixel-perfect food ordering application for SR Cafe, featuring a menu and detailed info page.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
